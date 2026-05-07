@@ -1,0 +1,208 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background: linear-gradient(rgb(241, 180, 191),rgb(243, 104, 127),rgb(245, 73, 102));
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+}
+.M1{
+    font-size:500%;
+    font-display: auto;
+    text-align: center;
+    padding: 10%;
+    color:rgb(66, 2, 16);
+    font-family: "Mea Culpa", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-weight: 500;
+    font-style: bold;
+    animation-name: grow;
+     animation-duration: 2s;
+    }
+
+@keyframes grow{
+    50% {transform: scale(2,2)}
+
+}
+    
+   
+
+#M2{
+    font-size:100%;
+    font-display: auto;
+    text-align: center;
+    padding: 10%;
+    color:rgb(66, 2, 16);
+    font-family: "Mea Culpa", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-weight: 500;
+    font-style: bold;
+    text-align: justify;
+   margin-bottom: 50px; 
+   animation-name: grow;
+     animation-duration: 2s;
+    }
+
+@keyframes grow{
+    50% {transform: scale(2,2)}
+
+
+   
+
+}
+.white-container{
+    
+    justify-content:center;
+    align-items:center;
+     display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: antiquewhite;
+    margin-bottom: 20cap;
+    animation-name: grow;
+     animation-duration: 2s;
+    }
+
+@keyframes grow{
+    50% {transform: scale(2,2)}
+
+}
+
+
+
+.B1{
+    width: 150px;
+    height: 50px;
+    padding:9px;
+    float:left;
+    margin:20px;
+    background-color: rgb(43, 3, 15);        /* Dark plum to match your font */
+    border-color: rgb(233, 90, 123);        /* Soft pink to match the background */
+    border-radius: 8px;
+    box-shadow: 0 0 5px #e95a7b,            /* Bright pink inner glow */
+            0 0 15px #cc2658,           /* Rich pink outer glow */
+            0 0 30px #2b030f;
+    color:whitesmoke;    
+    /*spread*/
+    animation-name: grow;
+     animation-duration: 2s;
+    }
+
+@keyframes grow{
+    50% {transform: scale(2,2)}
+
+
+}
+
+  
+    
+
+
+
+.boxes-container{
+  justify-content:center;
+    align-items:center;
+     display:flex;
+    justify-content: center;
+    align-items: center;
+    animation-name: grow;
+     animation-duration: 2s;
+    }
+
+@keyframes grow{
+    50% {transform: scale(2,2)}
+
+
+}
+#cake-display {
+    margin-top: 100px; /* Forces space so it can actually scroll */
+    min-height:50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20cap;
+}
+.surprise-text {
+    font-family:"Moon Dance", cursive;
+    font-size: 30px;
+    color:#2b030f;
+
+}
+.carousel{
+   background-color: #2b030f;
+    
+    /* 1. This makes the content go side-by-side (Horizontal) */
+    display: flex;
+    flex-direction: row; 
+    justify-content: space-around; /* Spreads the image and text evenly */
+    align-items: center;           /* Centers them vertically */
+    
+    /* 2. Fix the height so it isn't too long */
+    height: auto; 
+    padding: 40px;           /* Breathing room top/bottom */
+    min-height: 250px;            /* Minimum height to fit the photo */
+    
+    /* 3. Clean up the width and margins */
+    width: 100%;
+    margin-bottom: 10cap;          /* Small gap at the bottom */
+    overflow: hidden;
+    gap:20px;
+}
+.carousel ::-webkit-scrollbar{
+    display: none;
+    pointer-events:none;
+}
+
+
+
+.group{
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    gap:1em;
+    animation: spin 20s infinite linear;
+    padding-right: 20px;
+
+}
+.card{
+    margin-up:20px;
+    width:200px;
+    height:200px;
+    border-radius:20px;
+    margin-bottom: auto;
+             /* Matches your aesthetic */
+    box-shadow: 0 0 5px #e95a7b,            /* Bright pink inner glow */
+            0 0 15px #cc2658,           /* Rich pink outer glow */
+            0 0 30px #2b030f;
+    color:whitesmoke;
+
+                     
+    
+
+}
+@keyframes spin {
+    from{translate: 0;}
+    to{translate: -100%;}
+    
+}
+.fl{
+     margin-up:20px;
+    width: 100px;
+    height:100px;
+    border-radius:20px;
+    margin-bottom: auto;
+    }
+
+@keyframes grow{
+    50% {transform: scale(2,2)}
+}
+.fl2{
+    width:20%;
+    height:20%;
+}
+
+
+   
